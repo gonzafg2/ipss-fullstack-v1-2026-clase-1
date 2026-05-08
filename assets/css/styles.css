@@ -1,6 +1,9 @@
+#boton1 {
+    background-color: rgba(0, 128, 255, 0.5);
+}
 body {
-    color: red;
-    font-size: 5rem;
+        color: red;
+        font-size: 2rem;
 }
 
 .btn {
@@ -10,4 +13,22 @@ body {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+}
+.btn {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #f1f1f1;
+    padding: 20px;
+    text-align: center;
+}
+
+.seccion {
+    font-size: 2rem;
 }

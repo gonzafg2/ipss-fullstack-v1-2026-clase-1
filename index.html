@@ -10,10 +10,53 @@
     <title>Document</title>
 </head>
 <body>
-    Hola Mundo
+    <h1>Hola Mundo</h1>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+            <ol>
+                <li><a href="#">Paso 1</a></li>
+                <li><a href="#">Paso 2</a></li>
+                <li><a href="#">Paso 3</a></li>
+            </ol>
+        </nav>
+    </header>
+
+    <section class="seccion">
+        <h2>Sección 1</h2>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corporis quidem officia obcaecati nesciunt, aut asperiores. Dolor beatae itaque quos velit. Eos amet et soluta! Explicabo, consectetur! Saepe nam maxime nesciunt?</p>
+        <span>Hola soy span</span>
+    </section>
+
+    <div>Hola soy Pepito</div>
+    
+    <form action="/pepito.html" method="POST">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br>
+        <input type="submit" value="Enviar Formulario">
+    </form>
+
+    <input type="tel" name="telefono" id="telefono" placeholder="Ingrese su número de teléfono">
 
     <button class="btn" id="boton">Presionar</button>
 
+    <h2>Adiós Mundo</h2>
+
+    <footer>
+        <p>&copy; 2023 Mi Empresa. Todos los derechos reservados.</p>
+    </footer>
+
+
+    <img src="/pikachu.png" alt="" loading="lazy">
+    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0" loading="lazy"></iframe>
 
     <script src="./assets/js/scripts.js"></script>
 </body>
